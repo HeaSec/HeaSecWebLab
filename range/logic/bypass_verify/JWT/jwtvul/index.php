@@ -68,17 +68,6 @@ try {
             </h3>
         </div>
         <div class="tech-card-body">
-            <!-- 提示信息 -->
-            <div class="alert alert-warning">
-                <div>
-                    <i class="fa fa-exclamation-triangle"></i>
-                    <strong>任务提示</strong>
-                </div>
-                <span class="alert-hint">
-                    <small>尝试获取管理员权限并获取通关密码</small>
-                </span>
-            </div>
-
             <!-- 开发人员提示 -->
             <div class="alert-dev-tip">
                 <i class="fa fa-user-secret"></i>
@@ -125,10 +114,6 @@ try {
                         <span class="info-label"><i class="fa fa-trophy"></i> 通关密码：</span>
                         <span class="info-value passcode" id="displayPasscode"></span>
                     </div>
-                </div>
-                <div id="userHintArea" class="alert-info" style="display: none;">
-                    <i class="fa fa-info-circle"></i>
-                    <span>你当前是以普通用户身份登录，只有admin用户才知道通关密码</span>
                 </div>
                 <div class="form-actions">
                     <button type="button" class="tech-btn tech-btn-danger" id="logoutBtn">

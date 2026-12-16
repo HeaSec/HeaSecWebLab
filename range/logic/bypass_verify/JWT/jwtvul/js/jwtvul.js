@@ -177,11 +177,8 @@ function base64UrlDecode(str) {
             // 显示通关密码
             document.getElementById('passcodeArea').style.display = 'flex';
             document.getElementById('displayPasscode').textContent = userData.passcode;
-            document.getElementById('userHintArea').style.display = 'none';
         } else {
-            // 显示提示信息
             document.getElementById('passcodeArea').style.display = 'none';
-            document.getElementById('userHintArea').style.display = 'flex';
         }
     }
 
